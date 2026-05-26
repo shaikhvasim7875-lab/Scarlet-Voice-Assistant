@@ -1,0 +1,30 @@
+[
+  {
+    "question": ["hello", "hi", "namaste", "salam", "hey", "helo", "hi there", "namaskar", "pranam", "h"],
+    "answer": "Hello Sir, kaise ho aap? how are you ?"
+  },
+  {
+    "question": ["who are you", "tum kaun ho", "tum", "tu", "aap kaun ho", "apka naam kya hai", "bataye apkaun hain", "aapkaun ho", "tumhara naam kya hai", "tum kya ho"],
+    "answer": "Main ek smart voice assistant hoon Sacrlet mera naam hai, specially aapke liye banayi gayi."
+  },
+  {
+    "question": ["weather", "mausam", "aaj mausam", "aj ka mausam", "hawa kaisi hai", "m", "temperature kya hai", "weather kaise hai"],
+    "answer": "Sir, abhi weather feature add karna baaki hai, par jaldi aa jayega."
+  },
+  {
+    "question": ["ye software kaun banaya", "bana", "b", "scarlet ko kisne banaya", "project banane wale kaun", "tumhe kisne banaya", "developer kaun hai", "kaun banaya hai scarlet"],
+    "answer": "Ye group project hai  vasim  :  aur apke group me zoheeb , shubhum bhi hai "
+  },
+  {
+    "question": ["janam", "paida", "born", "scarlet ka birthday kya hai", "scarlet kab bana", "birthday date scarlet", "scarlet ka janamdin kab hai", "birthday scarlet"],
+    "answer": "mera koi specific birthdate nahi hai  par apne mujeh  15-08-2025 ko bana satrt kiya tha top shayad yahi  hai."
+  },
+  {
+    "question": ["guide ka naam kya hai", "project ka guide kaun", "g", "gai", "guid", "humare guide ka naam", "guaid", "gui", "project mentor kaun", "teacher kaun hai"],
+    "answer": "Miss. Shital Borole  hai, ye aapki guide hai."
+  },
+  {
+    "question": ["abhi aap kya padh rahe ho", "current education kya hai", "tum kis class me ho", "academy me kya kar rahe ho", "padhai me kya karte ho"],
+    "answer": "Main abhi 3rd year me hoon aur Computer Engineering kar raha hoon K.C.E.S College, Jalgaon me."
+  }
+]
